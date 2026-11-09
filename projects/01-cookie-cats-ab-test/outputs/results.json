@@ -1,0 +1,101 @@
+{
+  "n_control": 44700,
+  "n_treatment": 45489,
+  "alpha": 0.05,
+  "quality": {
+    "rows": 90189,
+    "unique_userids": true,
+    "missing_values": 0,
+    "arm_sizes": {
+      "gate_40": 45489,
+      "gate_30": 44700
+    },
+    "never_played_share": 0.0442847797403231,
+    "max_rounds": 49854,
+    "second_max_rounds": 2961,
+    "n_above_outlier_threshold": 1
+  },
+  "srm": {
+    "chi2": 6.9024049496058275,
+    "p_value": 0.008607987810836262,
+    "control_share": 0.49562585237667567,
+    "alarm_0.001": false,
+    "warning_0.05": true
+  },
+  "retention_1": {
+    "control_rate": 0.4481879194630872,
+    "treatment_rate": 0.44228274967574577,
+    "diff_pp": -0.5905169787341458,
+    "relative_lift_pct": -1.317565585974659,
+    "z": -1.7840862247974725,
+    "p_value": 0.07440965529691912,
+    "ci_low_pp": -1.2392439449445216,
+    "ci_high_pp": 0.058209987476230164,
+    "control_ci": [
+      0.44358236514774474,
+      0.45280237833639625
+    ],
+    "treatment_ci": [
+      0.43772374727049607,
+      0.44685149948007
+    ],
+    "bootstrap_ci_low_pp": -1.2522074958456633,
+    "bootstrap_ci_high_pp": 0.06061694094936228,
+    "share_control_better": 0.9653,
+    "bayes": {
+      "prob_control_better": 0.96336,
+      "expected_loss_ship_treatment_pp": 0.5951550682403853
+    },
+    "p_value_holm": 0.07440965529691912
+  },
+  "retention_7": {
+    "control_rate": 0.19020134228187918,
+    "treatment_rate": 0.18200004396667327,
+    "diff_pp": -0.8201298315205913,
+    "relative_lift_pct": -4.311903489646016,
+    "z": -3.164358912748191,
+    "p_value": 0.0015542499756142636,
+    "ci_low_pp": -1.3281552418885545,
+    "ci_high_pp": -0.3121044211526281,
+    "control_ci": [
+      0.18658979684366292,
+      0.19386613051747012
+    ],
+    "treatment_ci": [
+      0.17848120097823006,
+      0.18557259139286592
+    ],
+    "bootstrap_ci_low_pp": -1.3356254060093582,
+    "bootstrap_ci_high_pp": -0.3111327305177836,
+    "share_control_better": 0.9992,
+    "bayes": {
+      "prob_control_better": 0.99931,
+      "expected_loss_ship_treatment_pp": 0.82071458976563
+    },
+    "p_value_holm": 0.003108499951228527
+  },
+  "power": {
+    "mde_retention_7_pp": 0.7354622543033184,
+    "n_needed_for_0.5pp": 97682,
+    "n_needed_for_1.0pp": 24660
+  },
+  "engagement": {
+    "removed_rows": 1,
+    "median_control": 17.0,
+    "median_treatment": 16.0,
+    "mean_control": 51.342110561757536,
+    "mean_treatment": 51.29877552814966,
+    "mannwhitney_p": 0.05089155279145376,
+    "welch_log_p": 0.07237127222064664
+  },
+  "engagement_no_filter": {
+    "removed_rows": 0,
+    "median_control": 17.0,
+    "median_treatment": 16.0,
+    "mean_control": 52.45626398210291,
+    "mean_treatment": 51.29877552814966,
+    "mannwhitney_p": 0.05020880772044255,
+    "welch_log_p": 0.06964323357672904
+  },
+  "decision": "Do NOT ship gate_40: 7-day retention is lower and the interval excludes zero."
+}
