@@ -1,0 +1,6 @@
+work/
+__pycache__/
+.env*
+outputs/*.csv
+outputs/*.jsonl
+outputs/*.txt
